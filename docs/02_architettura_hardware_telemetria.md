@@ -1,7 +1,7 @@
 # 2. Architettura Hardware, Firmware e Telemetria
 
 ## 2.1 Prime Fasi di Sviluppo, Riferimenti Iniziali e Simulazione su Tinkercad
-Il percorso di realizzazione del sistema ha preso avvio da una fase esplorativa volta a definire un'architettura semplice, modulare e facilmente verificabile. Come punto di partenza concettuale è stato preso come riferimento un repository relativo a un sistema di irrigazione basato su ESP32 accoppiato a una pompa, utile per orientare la struttura generale del controllo e della logica di intervento, adattandola poi alle esigenze del presente progetto e al percorso di Ingegneria dell'Energia (curriculum elettrico).
+Il percorso di realizzazione del sistema ha preso avvio da una fase esplorativa volta a definire un'architettura semplice, modulare e facilmente verificabile. Come punto di partenza concettuale è stato preso come riferimento un repository relativo a un sistema di irrigazione basato su ESP32 accoppiato a una pompa, utile per orientare la struttura generale del controllo e della logica di intervento, adattandola poi alle esigenze del presente progetto.
 
 In questa fase iniziale sono stati acquisiti i primi componenti essenziali per costruire un prototipo dimostrativo: un microcontrollore Arduino Nano, un relè, una piccola breadboard, cavetti ponticelli pinnati per i collegamenti su breadboard, una pompa, un sensore di livello dell'acqua a galleggiante e un pacco da quattro batterie non ricaricabili da 6 V (un elemento di riserva e sicurezza che è stato mantenuto nell'architettura anche in seguito, per garantire continuità o una soglia di sicurezza nei periodi di scarsa insolazione o di non funzionamento della linea principale).
 
