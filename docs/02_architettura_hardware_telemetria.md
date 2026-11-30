@@ -21,7 +21,7 @@ Con l'introduzione dell'alimentazione solare, sono stati acquistati i pannelli f
 Per risolvere questa criticità e garantire un'alimentazione regolata e sicura per la logica e per i carichi a tensione nominale inferiore, è stato integrato un **convertitore buck** (step-down) per abbassare la tensione proveniente dalla sezione fotovoltaica. Accanto a questo stadio, l'architettura energetica è stata completata con la gestione delle batterie ricaricabili — includendo il controllo e la protezione legate alla tensione minima per preservarne l'integrità — e con il mantenimento del pacco da quattro batterie non ricaricabili da 6 V come riserva/sicurezza per i periodi di poca luce o per le condizioni di emergenza.
 
 Particolare attenzione è stata inoltre dedicata alla fase di attuazione: durante lo sviluppo sperimentale si è passati dall'impiego iniziale di un relè al pilotaggio tramite **MOSFET**, accompagnato da accorgimenti pratici quali l'inserimento di un condensatore di bypass in parallelo alla pompa per contenere i cali di tensione allo spunto, l'impiego di diodi di protezione sulle linee di alimentazione e la cura dei collegamenti di potenza (con serraggi a rame nudo nei morsetti a vite del MOSFET e separazione tra alimentazione logica e linea di potenza).
-![Stadio di pilotaggio con MOSFET](../project_photos/mosfet.jpg)
+<img src="../project_photos/mosfet.jpg" alt="Stadio di pilotaggio con MOSFET" width="400" />
 *Figura 2.2 – Dettaglio del modulo MOSFET e dei collegamenti di potenza.*
 
 ## 2.4 Mappatura dei Segnali, Firmware e Telemetria (HC-05)
