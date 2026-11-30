@@ -7,7 +7,7 @@ In questa fase iniziale sono stati acquisiti i primi componenti essenziali per c
 
 Prima e durante il montaggio fisico, **Tinkercad** — ambiente già utilizzato nel corso di Enertronica — è stato impiegato per scrivere il primo codice di controllo, testare la logica di funzionamento e verificare i livelli di tensione del circuito in un contesto sicuro e rapido da modificare. Nella simulazione iniziale di riferimento (mostrata in Figura 2.1, sviluppata partendo da una configurazione su breadboard con microcontrollore, sensore di umidità del suolo, attuazione, condensatore e alimentazione) sono stati verificati i collegamenti e il comportamento dei segnali prima di estendere il sistema con l'alimentazione fotovoltaica, la coppia di batterie ricaricabili (connessa poi con la logica e la gestione di controllo della tensione minima) e il modulo telemetrico.
 
-![Primo circuito simulato su Tinkercad](../project_photos/watering%20system%20plant%20%284%29.png)
+![Primo circuito simulato su Tinkercad](../project_photos/progetto-iniziale.png)
 *Figura 2.1 – Schema preliminare del sistema realizzato su Tinkercad per la verifica della logica e dei livelli di tensione.*
 
 ## 2.2 Evoluzione del Cablaggio: dalla Breadboard alla Basette Millefori
