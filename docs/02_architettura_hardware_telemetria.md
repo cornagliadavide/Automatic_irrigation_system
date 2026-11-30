@@ -25,6 +25,7 @@ Particolare attenzione è stata inoltre dedicata alla fase di attuazione: durant
   <img src="../project_photos/mosfet.jpg" alt="Stadio di pilotaggio con MOSFET" width="380" /><br>
   <em>Figura 2.2 – Dettaglio del modulo MOSFET e dei collegamenti di potenza.</em>
 </div>
+
 ## 2.4 Mappatura dei Segnali, Firmware e Telemetria (HC-05)
 Il firmware eseguito su Arduino Nano gestisce in modo coordinato l'acquisizione dei segnali, le protezioni operative, il comando dell'attuatore e l'invio dei dati telemetrici:
 
