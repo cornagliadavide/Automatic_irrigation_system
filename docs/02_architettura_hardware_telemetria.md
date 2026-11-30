@@ -22,10 +22,15 @@ Per risolvere questa criticità e garantire un'alimentazione regolata e sicura p
 
 Particolare attenzione è stata inoltre dedicata alla fase di attuazione: durante lo sviluppo sperimentale si è passati dall'impiego iniziale di un relè al pilotaggio tramite **MOSFET**, accompagnato da accorgimenti pratici quali l'inserimento di un condensatore di bypass in parallelo alla pompa per contenere i cali di tensione allo spunto, l'impiego di diodi di protezione sulle linee di alimentazione e la cura dei collegamenti di potenza (con serraggi a rame nudo nei morsetti a vite del MOSFET e separazione tra alimentazione logica e linea di potenza).
 <div align="center">
-  <img src="../project_photos/mosfet.jpg" alt="Stadio di pilotaggio con MOSFET" width="380" /><br>
-  <em>Figura 2.2 – Dettaglio del modulo MOSFET e dei collegamenti di potenza.</em>
+  <div style="display: inline-block; margin: 0 12px;">
+    <img src="../project_photos/mosfet.jpg" alt="Stadio di pilotaggio con MOSFET" width="320" /><br>
+    <em>Figura 2.2 – Modulo MOSFET e collegamenti di potenza.</em>
+  </div>
+  <div style="display: inline-block; margin: 0 12px;">
+    <img src="../project_photos/IMG_4708.JPG" alt="Convertitore buck step-down" width="320" /><br>
+    <em>Figura 2.3 – Convertitore buck per la regolazione della tensione.</em>
+  </div>
 </div>
-
 ## 2.4 Mappatura dei Segnali, Firmware e Telemetria (HC-05)
 Il firmware eseguito su Arduino Nano gestisce in modo coordinato l'acquisizione dei segnali, le protezioni operative, il comando dell'attuatore e l'invio dei dati telemetrici:
 
